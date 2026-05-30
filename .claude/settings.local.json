@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173/)",
+      "Bash(curl -s http://localhost:8000/api/pdf/list)",
+      "Bash(python3 -m json.tool)",
+      "Bash(python3 *)",
+      "Bash(pip3 list *)",
+      "Bash(timeout 30 curl *)",
+      "Bash(curl -s http://localhost:8000/api/health)",
+      "Bash(taskkill //F //IM python.exe)",
+      "Bash(/d/Python/python.exe run.py)",
+      "Bash(/d/Python/python.exe -c ' *)"
+    ]
+  }
+}
